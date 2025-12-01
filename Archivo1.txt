@@ -1,3 +1,7 @@
 Este es el archivo 1 
 modificado
 mas
+mas
+mas
+Este código se evoluciona con el objetivo de
+implementar una nueva Feature sobre mejoras en el carrito de compra
